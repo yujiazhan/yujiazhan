@@ -2,8 +2,6 @@
 
 **Harbin Institute of Technology, Shenzhen** · LLM inference and GPU systems
 
-I'm looking for an internship in **AI infrastructure or efficient inference**.
-
 [AIMIA Lab ↗](https://aimia-pku.github.io/)　·　[Code ↗](https://github.com/yujiazhan/majian)　·　[Benchmarks ↗](https://github.com/yujiazhan/majian/blob/main/REPORT.md)
 
 ## [Majian · 码间](https://github.com/yujiazhan/majian)
