@@ -18,8 +18,12 @@ Majian answers questions about a Git repository and cites the exact lines in the
 
 [Replay the workload](https://github.com/yujiazhan/majian/blob/main/benchmarks/replay.py)　·　[Compare routing policies](https://github.com/yujiazhan/majian/blob/main/ROUTING.md)　·　[Inspect eight-GPU results](https://github.com/yujiazhan/majian/blob/main/examples/eight-gpu-scaling.json)
 
-## Research interests
+## Efficient KV Cache Compression
 
-I study how to fit longer contexts into GPU memory while preserving retrieval quality. My current work explores low-rank approximation and quantization for the KV cache.
+A research project on memory-efficient long-context inference through joint low-rank compression and quantization of the KV cache. The project explores adaptive resource allocation and GPU kernel optimization to reduce memory consumption while preserving model quality.
+
+**Technologies** · PyTorch · Triton · CUDA · Quantization · Low-Rank Approximation
+
+🔒 Research in progress. Code and manuscript are currently private.
 
 `Python`  `PyTorch`  `CUDA`  `Triton`  `Linux`
