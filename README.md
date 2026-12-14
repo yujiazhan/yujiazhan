@@ -24,6 +24,6 @@ A research project on memory-efficient long-context inference through joint low-
 
 **Technologies** · PyTorch · Triton · CUDA · Quantization · Low-Rank Approximation
 
-🔒 Research in progress. Code and manuscript are currently private.
+📝 Manuscript in preparation for ACL. Code and manuscript are currently private.
 
 `Python`  `PyTorch`  `CUDA`  `Triton`  `Linux`
