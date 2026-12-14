@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="256" viewBox="0 0 960 256" role="img" aria-labelledby="title desc">
+<title id="title">Majian · First-token latency and goodput on one RTX 3090</title>
+<desc id="desc">With interleaved prefill and decode, increasing the chunk size from 256 to 768 tokens reduced short-request p95 time to first token from 1957 to 393 milliseconds. CUDA Graphs brought it to 242 milliseconds and raised goodput from 2.51 to 6.35 requests per second.</desc>
+<rect width="960" height="256" rx="18" fill="#0e1c30"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f2f7fc">
+<g font-size="16" font-weight="bold" letter-spacing="1.4" fill="#abbed6">
+<text x="27" y="35">PREFILL / DECODE</text><text x="287" y="35">SHORT REQUESTS</text><text x="646" y="35">GOODPUT</text>
+</g>
+<g font-size="18" fill="#d2def0">
+<text x="27" y="61">Chunk size · Execution</text><text x="287" y="61">p95 time to first token ↓</text><text x="646" y="61">Requests within SLO / s ↑</text>
+</g>
+<path d="M26 79H934 M26 134H934 M26 188H934" stroke="#2b4059"/>
+<g transform="translate(0,107)">
+<text x="27" y="7" font-size="20" font-weight="bold">256 tokens</text>
+<text x="143" y="7" font-size="18" fill="#c3d3e7">Eager</text>
+<rect x="287" y="-8" width="210.43" height="16" rx="4" fill="#5a92cb"/>
+<text x="612" y="7" text-anchor="end" font-size="21" font-weight="bold" fill="#edf3fb">1,957 ms</text>
+<rect x="646" y="-8" width="80.74" height="16" rx="4" fill="#389e9c"/>
+<text x="928" y="7" text-anchor="end" font-size="21" font-weight="bold" fill="#edf3fb">2.56</text>
+</g>
+<g transform="translate(0,161)">
+<text x="27" y="7" font-size="20" font-weight="bold">768 tokens</text>
+<text x="143" y="7" font-size="18" fill="#c3d3e7">Eager</text>
+<rect x="287" y="-8" width="42.22" height="16" rx="4" fill="#5a92cb"/>
+<text x="612" y="7" text-anchor="end" font-size="21" font-weight="bold" fill="#edf3fb">393 ms</text>
+<rect x="646" y="-8" width="79.16" height="16" rx="4" fill="#389e9c"/>
+<text x="928" y="7" text-anchor="end" font-size="21" font-weight="bold" fill="#edf3fb">2.51</text>
+</g>
+<g transform="translate(0,215)">
+<text x="27" y="7" font-size="20" font-weight="bold">768 tokens</text>
+<text x="143" y="7" font-size="18" fill="#c3d3e7">CUDA Graphs</text>
+<rect x="287" y="-8" width="25.97" height="16" rx="4" fill="#85c8ff"/>
+<text x="612" y="7" text-anchor="end" font-size="21" font-weight="bold" fill="#93d6ff">242 ms</text>
+<rect x="646" y="-8" width="200.27" height="16" rx="4" fill="#52e5c4"/>
+<text x="928" y="7" text-anchor="end" font-size="21" font-weight="bold" fill="#6af4d4">6.35</text>
+</g>
+</g>
+</svg>
